@@ -1,8 +1,9 @@
-/* General Styles */
+/* ----------------- ESTILOS GENERALES ----------------- */
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #f9f9f9;
     color: #333;
+    margin: 0;
 }
 
 a {
@@ -14,11 +15,32 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Banner Section */
+/* ----------------- MENÚ SUPERIOR ----------------- */
+nav {
+    background-color: #e63946;
+    color: white;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe6e6;
+}
+
+/* ----------------- BANNER ----------------- */
 .banner {
     background-color: #ffe6e6;
     color: #e63946;
     text-align: center;
+    padding: 50px;
 }
 
 .banner h1 {
@@ -28,18 +50,27 @@ a:hover {
 
 .banner .btn {
     background-color: #e63946;
-    border-color: #e63946;
+    border: none;
+    color: white;
     font-weight: bold;
+    padding: 12px 25px;
+    border-radius: 5px;
 }
 
 .banner .btn:hover {
     background-color: #ff4d6d;
 }
 
-/* Product Cards */
-.card {
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+/* ----------------- PRODUCTOS ----------------- */
+.productos .card {
+    margin: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
     border: none;
+    transition: transform 0.2s;
+}
+
+.productos .card:hover {
+    transform: scale(1.05);
 }
 
 .card-img-top {
@@ -57,60 +88,10 @@ a:hover {
     color: #555;
 }
 
-.btn-danger {
-    background-color: #d9534f;
-    border-color: #d9534f;
+/* ----------------- DESAYUNO Y MERIENDA ----------------- */
+.desayuno-merienda .card {
+    background-color: #fff8f0;
+    border-radius: 10px;
 }
 
-.btn-danger:hover {
-    background-color: #c9302c;
-    border-color: #ac2925;
-}
-
-/* Footer */
-footer {
-    background-color: #333;
-    color: #fff;
-}
-.boton {
-    background-color: #f76c6c;
-    color: white;
-    padding: 10px 20px;
-    text-decoration: none;
-    border-radius: 5px;
-    font-weight: bold;
-}
-
-.boton:hover {
-    background-color: #f44336;
-}
-
-/* Botón de arrepentimiento */
-.btn-arrepentimiento {
-    background-color: #7d55eb; /* Fondo lila */
-    color: white; /* Texto blanco */
-    padding: 10px 20px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-}
-
-.btn-arrepentimiento:hover {
-    background-color: #7d55eb; /* Fondo más oscuro al pasar el mouse */
-}
-button {
-    background-color: #4CAF50; /* Verde */
-    color: white;
-    border: none;
-    padding: 10px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: background-color 0.3s;
-}
-
-button:hover {
-    background-color: #45a049; /* Verde oscuro */
-}
-
+.desayuno-merienda .
